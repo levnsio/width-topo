@@ -8,8 +8,7 @@ Please follow the (Optional) Compiling C++ Extensions method described in that p
 # Optional: Adding Width Information to Topology
 If you need to incorporate width information into your topological features, you must patch the TopologyLayer source code:
 
-Replace the original sublevel.py file in the TopologyLayer installation
-(located at TopologyLayer/tree/master/topologylayer/functional/sublevel.py)
+Replace the original sublevel.py file in the TopologyLayer installation(located at TopologyLayer/tree/master/topologylayer/functional/sublevel.py)
 with the sublevel.py file provided in this repository (topoloss/sublevel.py).
 
 After the replacement, recompile and reinstall the TopologyLayer library following the same C++ extension steps.
